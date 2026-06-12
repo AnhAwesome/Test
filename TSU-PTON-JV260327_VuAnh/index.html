@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form onsubmit="save(event)">
+        <h2>"Thêm công việc mới"</h2>
+        <div>
+            <span>Tên công việc</span>
+            <input type="text" name="work" required minlength="5">
+        </div>
+        <div>
+            <span>Người thực hiện</span>
+            <input type="text" name="person" required>
+        </div>
+        <div>
+            <span>Deadline</span>
+            <input type="date" name="deadline" min="2026-06-13">
+        </div>
+        <div>
+            <span>Trạng thái</span>
+            <input type="radio" name="status" value="waiting">Chờ làm
+            <input type="radio" name="status" value="processing">Đang làm
+            <input type="radio" name="status" value="complete">Hoàn thành
+        </div>
+        <button>Lưu công việc</button>
+       
+    </form>
+    <table border="1">
+        <h2>Danh sách công việc</h2>
+        <thead>
+            <tr>
+                <th>Mã công việc</th>
+                <th>Tên công việc</th>
+                <th>Người thực hiện</th>
+                <th>Deadline</th>
+                <th>Trạng thái</th>
+                <th>Xóa</th>
+                <th>Sửa</th>
+                <th>
+                    <button onclick="sapXep()">Sắp xếp</button>
+                </th>
+            </tr>
+        </thead>
+        <tbody>
+            
+        </tbody>
+    </table>
+    <script src="./script.js"></script>
+</body>
+</html>
